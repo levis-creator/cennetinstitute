@@ -1,0 +1,370 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 60% 25%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 60% 25%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 60% 25%;
+    --primary: 0 60% 25%;
+    --primary-foreground: 48 100% 50%;
+    --secondary: 48 100% 50%;
+    --secondary-foreground: 0 60% 25%;
+    --muted: 30 30% 96%;
+    --muted-foreground: 0 30% 40%;
+    --accent: 48 100% 50%;
+    --accent-foreground: 0 60% 25%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 40% 80%;
+    --input: 30 40% 80%;
+    --ring: 48 100% 50%;
+    --radius: 0.625rem;
+    
+    /* African Color Palette */
+    --maroon: 0 60% 25%;
+    --gold: 48 100% 50%;
+    --gold-light: 48 80% 75%;
+    --terracotta: 15 60% 45%;
+    --earth-brown: 25 45% 35%;
+    --sage-green: 120 20% 45%;
+    --cream: 40 40% 96%;
+    --warm-white: 40 20% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-maroon {
+    color: hsl(var(--maroon));
+  }
+  .bg-maroon {
+    background-color: hsl(var(--maroon));
+  }
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+  .bg-gold {
+    background-color: hsl(var(--gold));
+  }
+  .border-gold {
+    border-color: hsl(var(--gold));
+  }
+  .bg-cream {
+    background-color: hsl(var(--cream));
+  }
+  .text-terracotta {
+    color: hsl(var(--terracotta));
+  }
+  .bg-terracotta {
+    background-color: hsl(var(--terracotta));
+  }
+  
+  /* African Pattern Backgrounds */
+  .african-pattern-1 {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4AF37' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  
+  .african-pattern-2 {
+    background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23661414' fill-opacity='0.05' fill-rule='evenodd'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  
+  .african-pattern-3 {
+    background-image: url("data:image/svg+xml,%3Csvg width='52' height='26' viewBox='0 0 52 26' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4AF37' fill-opacity='0.08'%3E%3Cpath d='M10 10c0-2.21-1.79-4-4-4-3.314 0-6-2.686-6-6h2c0 2.21 1.79 4 4 4 3.314 0 6 2.686 6 6h-2zm26 0c0-2.21-1.79-4-4-4-3.314 0-6-2.686-6-6h2c0 2.21 1.79 4 4 4 3.314 0 6 2.686 6 6h-2zm-13 13c0-2.21-1.79-4-4-4-3.314 0-6-2.686-6-6h2c0 2.21 1.79 4 4 4 3.314 0 6 2.686 6 6h-2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  
+  /* Mud Cloth Pattern */
+  .mud-cloth-pattern {
+    background-color: #f5f0e8;
+    background-image: 
+      repeating-linear-gradient(0deg, transparent, transparent 19px, rgba(102, 20, 20, 0.03) 19px, rgba(102, 20, 20, 0.03) 20px),
+      repeating-linear-gradient(90deg, transparent, transparent 19px, rgba(102, 20, 20, 0.03) 19px, rgba(102, 20, 20, 0.03) 20px);
+  }
+  
+  /* Kente-inspired stripes */
+  .kente-border {
+    background: linear-gradient(
+      90deg,
+      #661414 0%,
+      #661414 16.66%,
+      #D4AF37 16.66%,
+      #D4AF37 33.33%,
+      #228B22 33.33%,
+      #228B22 50%,
+      #D4AF37 50%,
+      #D4AF37 66.66%,
+      #661414 66.66%,
+      #661414 83.33%,
+      #D4AF37 83.33%,
+      #D4AF37 100%
+    );
+    height: 6px;
+  }
+}
+
+/* Custom scrollbar with African colors */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--cream));
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, hsl(var(--maroon)) 0%, hsl(var(--gold)) 100%);
+  border-radius: 6px;
+  border: 2px solid hsl(var(--cream));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--gold));
+}
+
+/* Animation classes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse-gold {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(212, 175, 55, 0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 2s infinite;
+}
+
+/* Hero overlay with African warmth */
+.hero-overlay {
+  background: linear-gradient(
+    135deg, 
+    rgba(102, 20, 20, 0.92) 0%, 
+    rgba(102, 20, 20, 0.75) 40%, 
+    rgba(102, 20, 20, 0.5) 70%,
+    rgba(102, 20, 20, 0.3) 100%
+  );
+}
+
+/* Card hover effects */
+.course-card {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid transparent;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px rgba(102, 20, 20, 0.15);
+  border-color: hsl(var(--gold));
+}
+
+/* African-inspired button styles */
+.btn-african {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn-african::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-african:hover::before {
+  left: 100%;
+}
+
+/* Navigation link hover with African style */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, hsl(var(--gold)), hsl(var(--terracotta)));
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Section dividers with African pattern */
+.section-divider {
+  height: 4px;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    hsl(var(--gold)) 20%, 
+    hsl(var(--maroon)) 50%, 
+    hsl(var(--gold)) 80%, 
+    transparent 100%
+  );
+}
+
+/* Decorative corner accents */
+.corner-accent {
+  position: relative;
+}
+
+.corner-accent::before,
+.corner-accent::after {
+  content: '';
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border: 3px solid hsl(var(--gold));
+}
+
+.corner-accent::before {
+  top: -10px;
+  left: -10px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.corner-accent::after {
+  bottom: -10px;
+  right: -10px;
+  border-left: none;
+  border-top: none;
+}
+
+/* Tab styling with African theme */
+.african-tab {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.african-tab[data-state="active"] {
+  background: linear-gradient(135deg, hsl(var(--maroon)) 0%, hsl(var(--maroon) / 0.9) 100%);
+  color: hsl(var(--gold));
+  box-shadow: 0 4px 15px rgba(102, 20, 20, 0.3);
+}
+
+.african-tab[data-state="active"]::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid hsl(var(--maroon));
+}
+
+/* Stat counter styling */
+.stat-number {
+  background: linear-gradient(135deg, hsl(var(--maroon)) 0%, hsl(var(--terracotta)) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Contact card styling */
+.contact-card {
+  background: linear-gradient(145deg, rgba(102, 20, 20, 0.95) 0%, rgba(102, 20, 20, 0.85) 100%);
+  border: 1px solid hsl(var(--gold) / 0.3);
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  border-color: hsl(var(--gold));
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Badge styling */
+.badge-african {
+  background: linear-gradient(135deg, hsl(var(--maroon)) 0%, hsl(var(--maroon) / 0.9) 100%);
+  color: hsl(var(--gold));
+  border: 1px solid hsl(var(--gold) / 0.3);
+}
+
+/* Image frame styling */
+.african-frame {
+  position: relative;
+  padding: 8px;
+  background: linear-gradient(135deg, hsl(var(--gold)) 0%, hsl(var(--terracotta)) 100%);
+  border-radius: 12px;
+}
+
+.african-frame img {
+  border-radius: 8px;
+  display: block;
+}
+
+/* Footer styling */
+.african-footer {
+  background: linear-gradient(180deg, hsl(var(--maroon)) 0%, hsl(var(--maroon) / 0.98) 100%);
+  border-top: 4px solid hsl(var(--gold));
+}
+
+/* Typography enhancements */
+.heading-african {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.subheading-african {
+  font-style: italic;
+  color: hsl(var(--terracotta));
+}
